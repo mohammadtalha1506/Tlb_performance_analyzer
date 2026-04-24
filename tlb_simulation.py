@@ -19,8 +19,9 @@ def simulate(n_accesses=100, tlb_size=TLB_SIZE):
         else:
             misses += 1
             if len(tlb) >= tlb_size:
-                tlb.pop(0)  # FIFO replacement
+                tlb.pop(0) #FIFO replacement implemented
             tlb.append(page)
+            
 #hit/miss calculation
     h = hits / (hits + misses)
     emat = h * (TLB_TIME + MEMORY_TIME) + (1 - h) * (TLB_TIME + 2 * MEMORY_TIME)
