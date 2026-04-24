@@ -40,7 +40,7 @@ for size in tlb_sizes:
 # Create screenshots folder if not exists
 os.makedirs("screenshots", exist_ok=True)
 
-# Plot graph
+#Graph showing TLB Size vs Hit Ratio
 plt.figure()
 plt.plot(tlb_sizes, hit_ratios, marker='o')
 plt.xlabel("TLB Size")
@@ -48,12 +48,8 @@ plt.ylabel("Hit Ratio")
 plt.title("TLB Size vs Hit Ratio")
 plt.grid()
 
-# Save graph as image (MOST IMPORTANT)
-plt.savefig("screenshots/tlb_graph.png")
+plt.savefig("screenshots/tlb_graph.png") #saving image
+plt.close() #closing plot
 
-# Close plot (prevents hanging issues)
-plt.close()
-
-# Confirmation message
 print("✅ Graph saved successfully!")
 print("📁 Location: screenshots/tlb_graph.png")
