@@ -24,7 +24,7 @@ def simulate(n_accesses=100, tlb_size=TLB_SIZE):
             
 #hit/miss calculation
     h = hits / (hits + misses)
-    emat = h * (TLB_TIME + MEMORY_TIME) + (1 - h) * (TLB_TIME + 2 * MEMORY_TIME)
+    emat = h * (TLB_TIME + MEMORY_TIME) + (1 - h) * (TLB_TIME + 2 * MEMORY_TIME) #EMAT calculated
 
     print("\n--- TLB Simulation Result ---")
     print("Total Accesses:", n_accesses)
